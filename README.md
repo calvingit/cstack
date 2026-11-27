@@ -19,9 +19,52 @@ CStack 是一套面向 AI Coding Agent 的工程方法 Skills，覆盖需求澄�
 /plugin install gitlab@cstack
 ```
 
-### 只装一个 Skill
+### 用 skills CLI 批量安装
 
-每个 Skill 目录自包含，可以单独复制到项目的 Skills 目录（例如 Claude Code 的 `.claude/skills/`）。不安装 `cstack-core` 也能运行：各 Skill 内嵌了独立运行所需的约束、产物和判据要点。
+`skills` CLI 直接读仓库里的 Skill 目录，一次装完两个插件。它会扫描仓库子目录（`plugins/cstack/skills/`、`plugins/gitlab/skills/`），共识别 45 个 Skill（`cstack` 38 个、`gitlab` 7 个）：
+
+```bash
+# 装到当前项目（<project>/.agents/skills）
+npx skills add calvingit/cstack --all
+
+# 装到用户级（~/.agents/skills），所有项目可用
+npx skills add calvingit/cstack --all -g
+```
+
+`--all` 等价于 `--skill '*' --agent '*' -y`：全部 Skill、装到所有已检测到的 Agent、跳过确认。要控制范围时换成显式参数：
+
+```bash
+# 先看仓库里有哪些 Skill，不安装
+npx skills add calvingit/cstack -l
+
+# 只装指定 Skill（可重复 -s），只装到指定 Agent（可重复 -a）
+npx skills add calvingit/cstack -s cstack-verify -s cstack-review -a claude-code -g
+
+# 不带参数进入交互：自己挑 Skill 和 Agent
+npx skills add calvingit/cstack
+```
+
+需要 Node.js 22.20 以上。安装后可执行 `npx skills list` 查看已装内容，`npx skills update` 更新，`npx skills remove` 卸载。
+
+### 手动安装
+
+`npx skills` 不可用时（Node 版本过低、内网或离线），或者只想装一两个 Skill，直接把仓库里的 Skill 目录复制到 `~/.agents/skills`：
+
+```bash
+git clone --depth 1 https://github.com/calvingit/cstack.git /tmp/cstack
+mkdir -p ~/.agents/skills
+
+# 两个插件的全部 Skill
+cp -R /tmp/cstack/plugins/cstack/skills/* ~/.agents/skills/
+cp -R /tmp/cstack/plugins/gitlab/skills/* ~/.agents/skills/
+
+# 只装一个 Skill
+cp -R /tmp/cstack/plugins/cstack/skills/cstack-verify ~/.agents/skills/
+```
+
+`~/.agents/skills` 是用户级目录，复制后所有项目都能用；只想给单个项目用时，把 `.agents/skills` 放在项目根目录下（各宿主自己的目录，例如 Claude Code 的 `.claude/skills/`，也同样有效）。
+
+每个 Skill 目录自包含：`SKILL.md` 是入口，同目录下的 `agents/`、`references/` 等资源要一起复制。不安装 `cstack-core` 也能运行，各 Skill 内嵌了独立运行所需的约束、产物和判据要点；`cstack-core` 提供的是跨 Skill 共享的判据索引，装了才能读到完整版。手动复制的 Skill 不会自动更新，升级时需要按同样方式重新复制覆盖。
 
 ## 为什么需要 CStack
 
@@ -120,6 +163,8 @@ codex plugin marketplace add calvingit/cstack
 ## 更新
 
 插件清单中的 `version` 供宿主判断是否更新，发布新版本时要同步改掉所有宿主清单，与 `.claude-plugin/plugin.json` 保持一致。需要立即替换时，也可以直接复制插件目录覆盖安装。
+
+用 `npx skills` 装的 Skill 按 lock 文件更新（`npx skills update`）；手动复制的 Skill 不会被自动更新，需要重新复制覆盖。
 
 ## 文档
 
