@@ -42,7 +42,6 @@
 | [cstack-second-pass](../plugins/cstack/skills/cstack-second-pass/SKILL.md) | 第一遍已能运行时，从变更前基线独立重写并比较两个候选 |
 | [cstack-ui-review](../plugins/cstack/skills/cstack-ui-review/SKILL.md) | 根据实际界面与交互检查视觉和可用性 |
 | [cstack-performance](../plugins/cstack/skills/cstack-performance/SKILL.md) | 测量性能、定位瓶颈并按授权优化 |
-| [cstack-pr-feedback](../plugins/cstack/skills/cstack-pr-feedback/SKILL.md) | 核实并处理 PR 评审意见，区分判断、修改和回复的授权 |
 | [cstack-handoff](../plugins/cstack/skills/cstack-handoff/SKILL.md) | 整理可核查的工作状态和下一步 |
 | [cstack-retro](../plugins/cstack/skills/cstack-retro/SKILL.md) | 复盘实际任务，提出有依据的改进 |
 | [cstack-visual-explain](../plugins/cstack/skills/cstack-visual-explain/SKILL.md) | 用图形解释工程概念、代码流程、方案或 PR 变更 |

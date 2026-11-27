@@ -155,7 +155,6 @@
 | cstack-research | Researcher |
 | cstack-performance | Explorer + Implementer |
 | cstack-prototype | Explorer + Implementer |
-| cstack-pr-feedback | Implementer + Reviewer（按需） |
 | cstack-challenge | Reviewer（对抗审查） |
 | cstack-wayfinding | Planner + Orchestrator（可选） |
 | cstack-create-design-md / cstack-create-project-profile / cstack-handoff / cstack-retro / cstack-bro | 主 Agent |
