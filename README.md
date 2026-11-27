@@ -119,7 +119,7 @@ codex plugin marketplace add calvingit/cstack
 
 ## 更新
 
-插件清单中的 `version` 供宿主判断是否更新，发布新版本时要同步改掉所有宿主清单，`check_repo.py` 会校验它们与 `.claude-plugin/plugin.json` 一致。需要立即替换时，也可以直接复制插件目录覆盖安装。
+插件清单中的 `version` 供宿主判断是否更新，发布新版本时要同步改掉所有宿主清单，与 `.claude-plugin/plugin.json` 保持一致。需要立即替换时，也可以直接复制插件目录覆盖安装。
 
 ## 文档
 
@@ -130,16 +130,6 @@ codex plugin marketplace add calvingit/cstack
 | [GitLab 插件](docs/gitlab.md) | 适用场景、七个技能的分工、glab 陷阱、实例能力矩阵、流水线校验边界、写操作安全约束 |
 | [Agent 角色](docs/agents.md) | 角色契约、可派发的子代理、独立性的判断 |
 
-## 仓库校验
-
-在仓库根目录运行：
-
-```bash
-python3 scripts/check_repo.py
-```
-
-脚本对 `plugins/` 下每个插件分别检查：Skill 名与目录一致、description 只使用中文和允许的英文术语并写成含「时使用」的正向触发语句、相对链接有效、各宿主清单与 `.claude-plugin/plugin.json` 的名称和版本一致、三个市场文件（`.claude-plugin/marketplace.json`、`.agents/plugins/marketplace.json`、`.grok-plugin/marketplace.json`）的条目、版本和 `source` 路径一致、`openai.yaml` 触发策略与 frontmatter 对齐，以及 Skill 和子代理使用该插件自己的前缀。GitHub Actions 在推送和 PR 事件上运行同一脚本。
-
 ## 贡献
 
-欢迎提交 Issue 和 PR。改动 Skill 时请同步更新对应的文档索引，并运行 `python3 scripts/check_repo.py`。
+欢迎提交 Issue 和 PR。改动 Skill 时请同步更新对应的文档索引。
