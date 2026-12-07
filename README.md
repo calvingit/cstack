@@ -151,6 +151,7 @@ codex plugin marketplace add calvingit/cstack
 | 宿主 | 清单 |
 | --- | --- |
 | Claude Code | `.claude-plugin/plugin.json` |
+| Devin CLI | `.devin-plugin/plugin.json` |
 | Codex | `plugin.json`、`.codex-plugin/plugin.json` |
 | Cursor | `plugin.json`、`.cursor-plugin/plugin.json` |
 | GitHub Copilot | `.github/plugin/plugin.json` |
