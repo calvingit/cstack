@@ -144,6 +144,17 @@ codex plugin marketplace add calvingit/cstack
 
 然后在 Codex 的 Plugins Directory 中选择并安装 `cstack` 或 `gitlab`。
 
+### Devin CLI
+
+仓库根目录不是插件，安装时必须指向插件子目录：
+
+```bash
+devin plugins install calvingit/cstack#plugins/cstack
+devin plugins install calvingit/cstack#plugins/gitlab
+```
+
+在 Devin 应用的 **Add plugin → From repository** 中，仓库填 `calvingit/cstack`，子目录分别填 `plugins/cstack` 或 `plugins/gitlab`。安装后用 `devin plugins list` 确认，变更在新会话中生效。
+
 ### 其他宿主
 
 每个插件目录都是完整的 Agent Plugins 包，并带有对应宿主的清单文件：
