@@ -1,6 +1,6 @@
 interface:
   display_name: "CStack 实现需求"
-  short_description: "改什么已经清楚时实现"
-  default_prompt: "使用 $cstack-implement 在授权范围内实现这次已经清楚的需求。"
+  short_description: "目标和范围明确时实现功能或修复问题"
+  default_prompt: "使用 $cstack-implement 在授权范围内实现已明确的需求，并按风险级别完成收尾。"
 policy:
   allow_implicit_invocation: true

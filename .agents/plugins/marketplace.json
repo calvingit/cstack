@@ -19,7 +19,7 @@
       "interface": {
         "displayName": "CStack"
       },
-      "version": "0.6.11"
+      "version": "1.0.0"
     },
     {
       "name": "gitlab",
@@ -35,7 +35,7 @@
       "interface": {
         "displayName": "GitLab"
       },
-      "version": "0.2.3"
+      "version": "0.3.0"
     }
   ]
 }

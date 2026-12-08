@@ -1,0 +1,6 @@
+interface:
+  display_name: "CStack 项目基座维护"
+  short_description: "手动触发：维护 PROFILE、AGENTS.md、验证方法或 DESIGN.md"
+  default_prompt: "使用 $cstack-project-setup 建立或更新项目工程档案、AGENTS.md、验证方法或 DESIGN.md。"
+policy:
+  allow_implicit_invocation: false

@@ -1,6 +1,6 @@
 interface:
-  display_name: "CStack 审查变更"
-  short_description: "审查改动里会造成影响的缺陷"
-  default_prompt: "使用 $cstack-review 审查当前变更里会造成影响的缺陷。"
+  display_name: "CStack 综合审查"
+  short_description: "审查代码改动、架构、影响半径、方案或测试有效性时"
+  default_prompt: "使用 $cstack-review 审查指定范围并按影响报告可证实的问题。"
 policy:
   allow_implicit_invocation: true

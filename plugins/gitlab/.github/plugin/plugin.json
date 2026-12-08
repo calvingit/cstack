@@ -1,8 +1,8 @@
 {
   "name": "gitlab",
   "displayName": "GitLab",
-  "version": "0.2.3",
-  "description": "自部署 GitLab 实例的协作 Skills：提交、MR、评审、变基、拆分与 CI 配置。",
+  "version": "0.3.0",
+  "description": "自部署 GitLab 实例协作 Skills（5 个）：glab 陷阱手册、MR 评审与草稿发布、MR 描述、提交/变基/MR 链拆分，以及 CI 流水线编写、诊断与优化。经 GitLab CE 16.11 实测校准。",
   "author": {
     "name": "calvingit"
   },

@@ -10,14 +10,14 @@
     {
       "name": "cstack",
       "source": "./plugins/cstack",
-      "version": "0.6.11",
-      "description": "六阶段工程方法 Skills、共享产物链，以及 cstack-explorer / cstack-implementer / cstack-verifier / cstack-reviewer / cstack-simplifier / cstack-researcher / cstack-architect 的可直接派发定义。"
+      "version": "1.0.0",
+      "description": "CStack 工程方法 Skills（20 个）与 4 个核心子代理（explorer / implementer / verifier / reviewer）：六阶段地图、L1/L2/L3 风险分级与共享产物链。"
     },
     {
       "name": "gitlab",
       "source": "./plugins/gitlab",
-      "version": "0.2.3",
-      "description": "自部署 GitLab 实例的日常协作 Skills：glab CLI 陷阱手册、MR 评审与提交前自查、MR 描述、提交信息、release 分支 rebase、大改动拆分，以及 CI 配置的编写、诊断与优化。经 GitLab CE 16.11 实测校准。"
+      "version": "0.3.0",
+      "description": "自部署 GitLab 实例协作 Skills（5 个）：glab 陷阱手册、MR 评审与草稿发布、MR 描述、提交/变基/MR 链拆分，以及 CI 流水线编写、诊断与优化。经 GitLab CE 16.11 实测校准。"
     }
   ]
 }

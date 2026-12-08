@@ -1,6 +1,6 @@
 interface:
   display_name: "GitLab MR 评审"
-  short_description: "评审 MR 或提交前自查：意图、评审意见、合并风险一次给全"
-  default_prompt: "使用 $gitlab-mr-review 评审这个 MR（或指定分支、diff）：先讲清它是什么，再给有证据的评审意见和合并风险；意见攒成草稿，发布前等我确认。"
+  short_description: "评审已创建的 GitLab MR、评估合并风险并发布草稿评论"
+  default_prompt: "使用 $gitlab-mr-review 评审这个 GitLab MR：给意图概括、有证据的评审意见与合并风险；意见先攒草稿，发布前等我确认。"
 policy:
   allow_implicit_invocation: true
